@@ -1,14 +1,6 @@
 {
   "Notices": [
     {
-      "NoticeId": 1077,
-      "StartDate": "2026-11-01T12:00:00",
-      "EndDate": "2026-11-30T23:59:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1077/3725/index522683644.html",
-      "Title": "生徒誕生日カレンダー",
-      "DisplayOrder": 0
-    },
-    {
       "NoticeId": 1081,
       "StartDate": "2026-11-10T15:00:00",
       "EndDate": "2027-01-01T11:00:00",
