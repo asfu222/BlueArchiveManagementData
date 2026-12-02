@@ -7,14 +7,6 @@
       "Url": "https://prod-notice.bluearchiveyostar.com/prod/1081/3732/index388260068.html",
       "Title": "アカウント引き継ぎ申請受付開始",
       "DisplayOrder": 0
-    },
-    {
-      "NoticeId": 1085,
-      "StartDate": "2026-11-24T15:00:00",
-      "EndDate": "2026-12-02T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1085/3745/index335440651.html",
-      "Title": "メンテナンス",
-      "DisplayOrder": 0
     }
   ],
   "Events": [
@@ -82,17 +74,17 @@
       "BannerEventTagPosition": 0
     },
     {
-      "BannerId": 1053,
-      "StartDate": "2026-11-25T12:31:29",
-      "EndDate": "2026-12-02T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1053/1361/",
+      "BannerId": 1054,
+      "StartDate": "2026-12-02T11:00:00",
+      "EndDate": "2026-12-09T03:59:59",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1054/1362/",
       "FileName": [
-        "Event_Banner_850_Jp_373577587.png"
+        "Raid_Banner_15_jp_new_68768188.png"
       ],
-      "LinkedLobbyBannerId": 10850,
-      "BannerType": 0,
+      "LinkedLobbyBannerId": 0,
+      "BannerType": 4,
       "BannerDisplayType": 0,
-      "BannerEventTagPosition": 0
+      "BannerEventTagPosition": 1
     }
   ],
   "ServerStatus": 1,
