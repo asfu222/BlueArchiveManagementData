@@ -4,8 +4,16 @@
       "NoticeId": 1081,
       "StartDate": "2026-11-10T15:00:00",
       "EndDate": "2027-01-01T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1081/3732/index388260068.html",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1081/3747/index79453014.html",
       "Title": "アカウント引き継ぎ申請受付開始",
+      "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1086,
+      "StartDate": "2026-12-01T15:00:00",
+      "EndDate": "2026-12-31T23:59:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1086/3749/index417585022.html",
+      "Title": "誕生日カレンダー",
       "DisplayOrder": 0
     }
   ],
