@@ -15,6 +15,14 @@
       "Url": "https://prod-notice.bluearchiveyostar.com/prod/1086/3749/index417585022.html",
       "Title": "誕生日カレンダー",
       "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1089,
+      "StartDate": "2026-12-08T15:00:00",
+      "EndDate": "2026-12-16T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1089/3752/index394092998.html",
+      "Title": "メンテナンス",
+      "DisplayOrder": 0
     }
   ],
   "Events": [
@@ -33,12 +41,28 @@
       "Url": "https://prod-notice.bluearchiveyostar.com/prod/1084/3738/index745846539.html",
       "Title": "イベント紹介",
       "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1087,
+      "StartDate": "2026-12-08T14:00:00",
+      "EndDate": "2026-12-23T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1087/3753/index909632347.html",
+      "Title": "ピックアップ予告",
+      "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1088,
+      "StartDate": "2026-12-08T15:00:00",
+      "EndDate": "2026-12-23T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1088/3751/index137501443.html",
+      "Title": "イベント紹介",
+      "DisplayOrder": 0
     }
   ],
   "Issues": [],
   "Maintenance": {
-    "StartDate": "2026-11-25T11:00:00",
-    "EndDate": "2026-11-25T19:00:00",
+    "StartDate": "2026-12-09T11:00:00",
+    "EndDate": "2026-12-09T17:00:00",
     "Text": "定期メンテナンス中"
   },
   "Banners": [
