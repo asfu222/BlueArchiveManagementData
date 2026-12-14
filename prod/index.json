@@ -23,6 +23,14 @@
       "Url": "https://prod-notice.bluearchiveyostar.com/prod/1089/3754/index986764537.html",
       "Title": "メンテナンス",
       "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1090,
+      "StartDate": "2026-12-14T19:00:00",
+      "EndDate": "2026-12-19T20:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1090/3756/index668561604.html",
+      "Title": "ブルアカらいぶ！配信情報",
+      "DisplayOrder": 0
     }
   ],
   "Events": [
