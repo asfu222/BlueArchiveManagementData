@@ -17,14 +17,6 @@
       "DisplayOrder": 0
     },
     {
-      "NoticeId": 1089,
-      "StartDate": "2026-12-08T15:00:00",
-      "EndDate": "2026-12-16T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1089/3754/index986764537.html",
-      "Title": "メンテナンス",
-      "DisplayOrder": 0
-    },
-    {
       "NoticeId": 1090,
       "StartDate": "2026-12-14T19:00:00",
       "EndDate": "2026-12-19T20:00:00",
@@ -137,30 +129,17 @@
       "BannerEventTagPosition": 0
     },
     {
-      "BannerId": 1066,
-      "StartDate": "2026-12-09T12:06:57",
-      "EndDate": "2026-12-16T03:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1066/1378/",
+      "BannerId": 1068,
+      "StartDate": "2026-12-16T11:00:00",
+      "EndDate": "2026-12-23T03:59:59",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1068/1380/",
       "FileName": [
-        "TimeAttack_Banner_Jp_new_506003490.png"
+        "EliminateRaid_Banner_11_jp_new_220544158.png"
       ],
       "LinkedLobbyBannerId": 0,
-      "BannerType": 26,
+      "BannerType": 27,
       "BannerDisplayType": 0,
       "BannerEventTagPosition": 1
-    },
-    {
-      "BannerId": 1067,
-      "StartDate": "2026-12-09T12:07:49",
-      "EndDate": "2026-12-16T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1067/1379/",
-      "FileName": [
-        "Event_Banner_865_Jp_826513165.png"
-      ],
-      "LinkedLobbyBannerId": 865,
-      "BannerType": 0,
-      "BannerDisplayType": 0,
-      "BannerEventTagPosition": 0
     }
   ],
   "ServerStatus": 1,
