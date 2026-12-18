@@ -417,6 +417,21 @@
       "GotoUrl": null,
       "DisplayOrder": 1,
       "PopupOKText": ""
+    },
+    {
+      "GuidePopupId": 53,
+      "GuidePopupType": 1,
+      "PopupType": 1,
+      "StartDate": "2026-12-19T18:50:00",
+      "EndDate": "2026-12-19T21:15:00",
+      "FileName": "Lobby_Banner_202612生放送.png",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GuidePopup/53/86/",
+      "Message": "　　　　　ブルアカらいぶ！　　 　　　放送中！",
+      "SurveyId": 0,
+      "NotifyUrl": null,
+      "GotoUrl": "https://app.adjust.com/27ab6x66?redirect=https%3A%2F%2Fwww.youtube.com%2Flive%2F_nGkFQHZXMM",
+      "DisplayOrder": 0,
+      "PopupOKText": "見に行く"
     }
   ],
   "DownloadLimitTime": 3600.0,
