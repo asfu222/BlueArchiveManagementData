@@ -15,30 +15,46 @@
       "Url": "https://prod-notice.bluearchiveyostar.com/prod/1086/3749/index417585022.html",
       "Title": "誕生日カレンダー",
       "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1093,
+      "StartDate": "2026-12-22T15:00:00",
+      "EndDate": "2027-01-06T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1093/3760/index377089888.html",
+      "Title": "「仮想適性試験」について",
+      "DisplayOrder": 0
+    },
+    {
+      "NoticeId": 1094,
+      "StartDate": "2026-12-22T15:00:00",
+      "EndDate": "2026-12-30T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1094/3761/index593226615.html",
+      "Title": "メンテナンス",
+      "DisplayOrder": 0
     }
   ],
   "Events": [
     {
-      "NoticeId": 1087,
-      "StartDate": "2026-12-08T14:00:00",
-      "EndDate": "2026-12-23T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1087/3753/index909632347.html",
+      "NoticeId": 1091,
+      "StartDate": "2026-12-22T14:00:00",
+      "EndDate": "2027-01-06T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1091/3757/index113534137.html",
       "Title": "ピックアップ予告",
       "DisplayOrder": 0
     },
     {
-      "NoticeId": 1088,
-      "StartDate": "2026-12-08T15:00:00",
-      "EndDate": "2026-12-23T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1088/3751/index137501443.html",
+      "NoticeId": 1092,
+      "StartDate": "2026-12-22T15:00:00",
+      "EndDate": "2027-01-06T11:00:00",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1092/3758/index590456197.html",
       "Title": "イベント紹介",
       "DisplayOrder": 0
     }
   ],
   "Issues": [],
   "Maintenance": {
-    "StartDate": "2026-12-09T11:00:00",
-    "EndDate": "2026-12-09T17:00:00",
+    "StartDate": "2026-12-23T11:00:00",
+    "EndDate": "2026-12-23T21:00:00",
     "Text": "定期メンテナンス中"
   },
   "Banners": [
