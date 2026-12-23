@@ -28,7 +28,7 @@
       "NoticeId": 1094,
       "StartDate": "2026-12-22T15:00:00",
       "EndDate": "2026-12-30T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1094/3761/index593226615.html",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1094/3764/index865539327.html",
       "Title": "メンテナンス",
       "DisplayOrder": 0
     }
@@ -46,7 +46,7 @@
       "NoticeId": 1092,
       "StartDate": "2026-12-22T15:00:00",
       "EndDate": "2027-01-06T11:00:00",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1092/3758/index590456197.html",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/1092/3763/index719298389.html",
       "Title": "イベント紹介",
       "DisplayOrder": 0
     }
@@ -111,11 +111,11 @@
       "BannerEventTagPosition": 0
     }
   ],
-  "ServerStatus": 7,
-  "LatestClientVersion": "1.75.477510",
-  "LatestAndroidClientVersion": "1.75.477510",
-  "LatestIosClientVersion": "1.75.477510",
-  "LatestPCClientVersion": "1.75.477510",
+  "ServerStatus": 5,
+  "LatestClientVersion": "1.76.484297",
+  "LatestAndroidClientVersion": "1.76.484297",
+  "LatestIosClientVersion": "1.76.484297",
+  "LatestPCClientVersion": "1.76.484297",
   "GachaProbabilityDisplay": [
     {
       "GachaProbabilityDisplayId": 62,
