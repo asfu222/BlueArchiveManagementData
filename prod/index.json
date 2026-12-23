@@ -59,77 +59,51 @@
   },
   "Banners": [
     {
-      "BannerId": 1055,
-      "StartDate": "2026-12-09T11:12:08",
-      "EndDate": "2026-12-23T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1055/1363/",
+      "BannerId": 1069,
+      "StartDate": "2026-12-23T11:13:28",
+      "EndDate": "2027-01-06T10:59:59",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1069/1383/",
       "FileName": [
-        "Lobby_Banner_シミコ(マジカル)_593694260.png"
+        "Lobby_Banner_イクミPU_814405916.png"
       ],
-      "LinkedLobbyBannerId": 1092,
+      "LinkedLobbyBannerId": 1100,
+      "BannerType": 1,
+      "BannerDisplayType": 0,
+      "BannerEventTagPosition": 1
+    },
+    {
+      "BannerId": 1070,
+      "StartDate": "2026-12-23T11:14:32",
+      "EndDate": "2027-01-06T10:59:59",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1070/1384/",
+      "FileName": [
+        "Lobby_Banner_マミPU_90633473.png"
+      ],
+      "LinkedLobbyBannerId": 1101,
       "BannerType": 1,
       "BannerDisplayType": 0,
       "BannerEventTagPosition": 0
     },
     {
-      "BannerId": 1056,
-      "StartDate": "2026-12-09T11:18:48",
-      "EndDate": "2026-12-23T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1056/1364/",
+      "BannerId": 1071,
+      "StartDate": "2026-12-23T11:15:24",
+      "EndDate": "2027-01-06T10:59:59",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1071/1387/",
       "FileName": [
-        "復刻_Lobby_Banner_スズミ(マジカル)_2026_545666554.png"
+        "Event_Banner_866_Jp_438402883.png"
       ],
-      "LinkedLobbyBannerId": 1093,
-      "BannerType": 1,
+      "LinkedLobbyBannerId": 866,
+      "BannerType": 0,
       "BannerDisplayType": 0,
       "BannerEventTagPosition": 0
     },
     {
-      "BannerId": 1057,
-      "StartDate": "2026-12-09T11:21:40",
-      "EndDate": "2026-12-23T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1057/1365/",
+      "BannerId": 1072,
+      "StartDate": "2026-12-23T11:21:04",
+      "EndDate": "2026-12-30T10:59:59",
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1072/1386/",
       "FileName": [
-        "復刻_Lobby_Banner_レイサ(マジカル)_2026_848917540.png"
-      ],
-      "LinkedLobbyBannerId": 1094,
-      "BannerType": 1,
-      "BannerDisplayType": 0,
-      "BannerEventTagPosition": 0
-    },
-    {
-      "BannerId": 1063,
-      "StartDate": "2026-12-09T12:05:28",
-      "EndDate": "2026-12-23T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1063/1374/",
-      "FileName": [
-        "復刻_Lobby_Banner_ウイ_2026_334094217.png"
-      ],
-      "LinkedLobbyBannerId": 1095,
-      "BannerType": 1,
-      "BannerDisplayType": 0,
-      "BannerEventTagPosition": 0
-    },
-    {
-      "BannerId": 1064,
-      "StartDate": "2026-12-09T12:06:07",
-      "EndDate": "2026-12-23T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1064/1375/",
-      "FileName": [
-        "復刻_Lobby_Banner_ツクヨ_2026_371875967.png"
-      ],
-      "LinkedLobbyBannerId": 1096,
-      "BannerType": 1,
-      "BannerDisplayType": 0,
-      "BannerEventTagPosition": 0
-    },
-    {
-      "BannerId": 1065,
-      "StartDate": "2026-12-09T12:06:33",
-      "EndDate": "2026-12-23T10:59:59",
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/Banner/1065/1376/",
-      "FileName": [
-        "Event_Banner_851_Jp_new_322518399.png"
+        "Event_Banner_851_Jp_new_784675437.png"
       ],
       "LinkedLobbyBannerId": 10851,
       "BannerType": 0,
@@ -137,7 +111,7 @@
       "BannerEventTagPosition": 0
     }
   ],
-  "ServerStatus": 1,
+  "ServerStatus": 7,
   "LatestClientVersion": "1.75.477510",
   "LatestAndroidClientVersion": "1.75.477510",
   "LatestIosClientVersion": "1.75.477510",
@@ -198,45 +172,21 @@
       "GachaDisplayTag": -1
     },
     {
-      "GachaProbabilityDisplayId": 672,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/672/index.html",
-      "LinkedLobbyBannerId": 1090,
+      "GachaProbabilityDisplayId": 679,
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/679/index.html",
+      "LinkedLobbyBannerId": 1100,
       "GachaDisplayTag": -1
     },
     {
-      "GachaProbabilityDisplayId": 673,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/673/index.html",
-      "LinkedLobbyBannerId": 1091,
+      "GachaProbabilityDisplayId": 680,
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/680/index.html",
+      "LinkedLobbyBannerId": 1101,
       "GachaDisplayTag": -1
     },
     {
-      "GachaProbabilityDisplayId": 674,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/674/index.html",
-      "LinkedLobbyBannerId": 1092,
-      "GachaDisplayTag": -1
-    },
-    {
-      "GachaProbabilityDisplayId": 675,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/675/index.html",
-      "LinkedLobbyBannerId": 1093,
-      "GachaDisplayTag": -1
-    },
-    {
-      "GachaProbabilityDisplayId": 676,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/676/index.html",
-      "LinkedLobbyBannerId": 1094,
-      "GachaDisplayTag": -1
-    },
-    {
-      "GachaProbabilityDisplayId": 677,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/677/index.html",
-      "LinkedLobbyBannerId": 1095,
-      "GachaDisplayTag": -1
-    },
-    {
-      "GachaProbabilityDisplayId": 678,
-      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/678/index.html",
-      "LinkedLobbyBannerId": 1096,
+      "GachaProbabilityDisplayId": 681,
+      "Url": "https://prod-notice.bluearchiveyostar.com/prod/GachaProbabilityDisplay/681/index.html",
+      "LinkedLobbyBannerId": 7000,
       "GachaDisplayTag": -1
     }
   ],
@@ -435,6 +385,6 @@
     "PopupEnable": true,
     "FinalPopupStartDate": null,
     "GotoUrl": "https://ba-account-migration.yostar.co.jp",
-    "ImageUrl": "https://prod-notice.bluearchiveyostar.com/prod/ServiceTransferNotice/ServiceTansperNotice_20261118105539_20261125141440.png"
+    "ImageUrl": "https://prod-notice.bluearchiveyostar.com/prod/ServiceTransferNotice/ServiceTansperNotice_20261223111529.png"
   }
 }
